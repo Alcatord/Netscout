@@ -18,7 +18,7 @@
 
 **Network Scanner — Pure Python | Zero external dependencies**
 
-*Discover hosts · Scan ports · Grab banners · Detect dangers*
+*Discover hosts · Scan ports ·  Grab banners · Detect dangers*
 
 </div>
 
